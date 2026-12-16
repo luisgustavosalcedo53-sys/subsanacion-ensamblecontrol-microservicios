@@ -1,0 +1,13 @@
+{
+  "prueba": "robot_inexistente_404",
+  "fecha_utc": "2026-12-16T15:54:06.022703+00:00",
+  "metodo": "GET",
+  "url": "http://127.0.0.1:8082/api/robots/99999",
+  "entrada": null,
+  "estado_esperado": 404,
+  "estado_obtenido": 404,
+  "correcto": true,
+  "respuesta": {
+    "error": "El robot no existe"
+  }
+}

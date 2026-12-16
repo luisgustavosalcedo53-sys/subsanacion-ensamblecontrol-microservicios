@@ -1,0 +1,284 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] subsanacion-java                                                   [pom]
+[INFO] portal-service                                                     [jar]
+[INFO] ordenes-service                                                    [jar]
+[INFO] robots-service                                                     [jar]
+[INFO] inventario-service                                                 [jar]
+[INFO] calidad-service                                                    [jar]
+[INFO] 
+[INFO] ----------------< pe.edu.subsanacion:subsanacion-java >-----------------
+[INFO] Building subsanacion-java 1.0.0                                    [1/6]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] -----------------< pe.edu.subsanacion:portal-service >------------------
+[INFO] Building portal-service 1.0.0                                      [2/6]
+[INFO]   from portal-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ portal-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 8 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ portal-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 5 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ portal-service ---
+[INFO] skip non existing resourceDirectory C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\portal-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ portal-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ portal-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running pe.edu.portal.PlantaServiceHttpTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.118 s -- in pe.edu.portal.PlantaServiceHttpTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ portal-service ---
+[INFO] Building jar: C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\portal-service\target\portal-service-1.0.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.5.16:repackage (repackage) @ portal-service ---
+[INFO] Replacing main artifact C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\portal-service\target\portal-service-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\portal-service\target\portal-service-1.0.0.jar.original
+[INFO] 
+[INFO] -----------------< pe.edu.subsanacion:ordenes-service >-----------------
+[INFO] Building ordenes-service 1.0.0                                     [3/6]
+[INFO]   from ordenes-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ordenes-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ ordenes-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 8 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ordenes-service ---
+[INFO] skip non existing resourceDirectory C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\ordenes-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ ordenes-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ ordenes-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running pe.edu.ordenes.OrdenServiceTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Gustavo\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.144 s -- in pe.edu.ordenes.OrdenServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ ordenes-service ---
+[INFO] Building jar: C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\ordenes-service\target\ordenes-service-1.0.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.5.16:repackage (repackage) @ ordenes-service ---
+[INFO] Replacing main artifact C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\ordenes-service\target\ordenes-service-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\ordenes-service\target\ordenes-service-1.0.0.jar.original
+[INFO] 
+[INFO] -----------------< pe.edu.subsanacion:robots-service >------------------
+[INFO] Building robots-service 1.0.0                                      [4/6]
+[INFO]   from robots-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ robots-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ robots-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 4 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ robots-service ---
+[INFO] skip non existing resourceDirectory C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\robots-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ robots-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ robots-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running pe.edu.robots.ApiTest
+10:50:55.231 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [pe.edu.robots.ApiTest]: ApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:50:55.682 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration pe.edu.robots.Application for test class pe.edu.robots.ApiTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-16T10:50:57.110-05:00  INFO 24572 --- [robots-service] [           main] pe.edu.robots.ApiTest                    : Starting ApiTest using Java 21.0.12.1 with PID 24572 (started by Gustavo in C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\robots-service)
+2026-12-16T10:50:57.113-05:00  INFO 24572 --- [robots-service] [           main] pe.edu.robots.ApiTest                    : No active profile set, falling back to 1 default profile: "default"
+2026-12-16T10:51:01.392-05:00  INFO 24572 --- [robots-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-16T10:51:02.199-05:00  INFO 24572 --- [robots-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:robots user=SA
+2026-12-16T10:51:02.210-05:00  INFO 24572 --- [robots-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-16T10:51:04.927-05:00  INFO 24572 --- [robots-service] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-16T10:51:04.927-05:00  INFO 24572 --- [robots-service] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-16T10:51:04.960-05:00  INFO 24572 --- [robots-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-16T10:51:05.002-05:00  INFO 24572 --- [robots-service] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 71 ms
+2026-12-16T10:51:05.215-05:00  INFO 24572 --- [robots-service] [           main] pe.edu.robots.ApiTest                    : Started ApiTest in 9.067 seconds (process running for 11.91)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Gustavo\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.05 s -- in pe.edu.robots.ApiTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ robots-service ---
+[INFO] Building jar: C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\robots-service\target\robots-service-1.0.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.5.16:repackage (repackage) @ robots-service ---
+[INFO] Replacing main artifact C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\robots-service\target\robots-service-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\robots-service\target\robots-service-1.0.0.jar.original
+[INFO] 
+[INFO] ---------------< pe.edu.subsanacion:inventario-service >----------------
+[INFO] Building inventario-service 1.0.0                                  [5/6]
+[INFO]   from inventario-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ inventario-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ inventario-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 4 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ inventario-service ---
+[INFO] skip non existing resourceDirectory C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\inventario-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ inventario-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ inventario-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running pe.edu.inventario.ApiTest
+10:51:15.595 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [pe.edu.inventario.ApiTest]: ApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:51:16.236 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration pe.edu.inventario.Application for test class pe.edu.inventario.ApiTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-16T10:51:17.821-05:00  INFO 23844 --- [inventario-service] [           main] pe.edu.inventario.ApiTest                : Starting ApiTest using Java 21.0.12.1 with PID 23844 (started by Gustavo in C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\inventario-service)
+2026-12-16T10:51:17.840-05:00  INFO 23844 --- [inventario-service] [           main] pe.edu.inventario.ApiTest                : No active profile set, falling back to 1 default profile: "default"
+2026-12-16T10:51:20.906-05:00  INFO 23844 --- [inventario-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-16T10:51:21.417-05:00  INFO 23844 --- [inventario-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:inventario user=SA
+2026-12-16T10:51:21.424-05:00  INFO 23844 --- [inventario-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-16T10:51:23.178-05:00  INFO 23844 --- [inventario-service] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-16T10:51:23.179-05:00  INFO 23844 --- [inventario-service] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-16T10:51:23.196-05:00  INFO 23844 --- [inventario-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-16T10:51:23.225-05:00  INFO 23844 --- [inventario-service] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 43 ms
+2026-12-16T10:51:23.386-05:00  INFO 23844 --- [inventario-service] [           main] pe.edu.inventario.ApiTest                : Started ApiTest in 6.703 seconds (process running for 9.203)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Gustavo\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.70 s -- in pe.edu.inventario.ApiTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ inventario-service ---
+[INFO] Building jar: C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\inventario-service\target\inventario-service-1.0.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.5.16:repackage (repackage) @ inventario-service ---
+[INFO] Replacing main artifact C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\inventario-service\target\inventario-service-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\inventario-service\target\inventario-service-1.0.0.jar.original
+[INFO] 
+[INFO] -----------------< pe.edu.subsanacion:calidad-service >-----------------
+[INFO] Building calidad-service 1.0.0                                     [6/6]
+[INFO]   from calidad-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ calidad-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ calidad-service ---
+[INFO] Recompiling the module because of added or removed source files.
+[INFO] Compiling 4 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ calidad-service ---
+[INFO] skip non existing resourceDirectory C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\calidad-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ calidad-service ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ calidad-service ---
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ calidad-service ---
+[INFO] Building jar: C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\calidad-service\target\calidad-service-1.0.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.5.16:repackage (repackage) @ calidad-service ---
+[INFO] Replacing main artifact C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\calidad-service\target\calidad-service-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\Gustavo\Documents\Codex\2026-12-16\re\outputs\Ejercicio_2_Planta_Microservicios\calidad-service\target\calidad-service-1.0.0.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for subsanacion-java 1.0.0:
+[INFO] 
+[INFO] subsanacion-java ................................... SUCCESS [  0.008 s]
+[INFO] portal-service ..................................... SUCCESS [ 24.131 s]
+[INFO] ordenes-service .................................... SUCCESS [ 11.943 s]
+[INFO] robots-service ..................................... SUCCESS [ 22.203 s]
+[INFO] inventario-service ................................. SUCCESS [ 17.114 s]
+[INFO] calidad-service .................................... SUCCESS [  2.399 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:19 min
+[INFO] Finished at: 2026-12-16T10:51:29-05:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,10 @@
+$ docker compose exec -T bd-service psql -U administrador -d administracion -c SELECT datname, pg_get_userbyid(datdba) AS propietario FROM pg_database WHERE datname IN ('ordenesdb','robotsdb','inventariodb','calidaddb') ORDER BY datname;
+
+   datname    | propietario 
+--------------+-------------
+ calidaddb    | calidad
+ inventariodb | inventario
+ ordenesdb    | ordenes
+ robotsdb     | robots
+(4 rows)
+

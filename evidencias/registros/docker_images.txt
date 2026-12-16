@@ -1,0 +1,10 @@
+$ docker images --filter reference=subsanacion/*
+
+IMAGE                                ID             DISK USAGE   CONTENT SIZE   EXTRA
+subsanacion/calidad-service:1.0      96ad08f9abd6        485MB          137MB   U    
+subsanacion/grua-mvc:1.0             323225590aac        485MB          137MB        
+subsanacion/grua-mvc:ejercicio1      ee8d24d88a36        485MB          137MB   U    
+subsanacion/inventario-service:1.0   98cdcb24a168        485MB          137MB   U    
+subsanacion/ordenes-service:1.0      baad3bb68eb2        485MB          137MB   U    
+subsanacion/portal-service:1.0       8d5478dcecf7        478MB          134MB   U    
+subsanacion/robots-service:1.0       1b5bb522f0e3        485MB          137MB   U    

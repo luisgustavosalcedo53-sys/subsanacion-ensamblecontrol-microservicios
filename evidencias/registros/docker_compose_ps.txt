@@ -1,0 +1,9 @@
+$ docker compose ps
+
+NAME                                        IMAGE                                COMMAND                  SERVICE              CREATED              STATUS                        PORTS
+subsanacion-ensamble-bd-service-1           postgres:17-alpine                   "docker-entrypoint.s…"   bd-service           About a minute ago   Up About a minute (healthy)   127.0.0.1:15433->5432/tcp
+subsanacion-ensamble-calidad-service-1      subsanacion/calidad-service:1.0      "java -XX:MaxRAMPerc…"   calidad-service      About a minute ago   Up About a minute             127.0.0.1:8084->8084/tcp
+subsanacion-ensamble-inventario-service-1   subsanacion/inventario-service:1.0   "java -XX:MaxRAMPerc…"   inventario-service   About a minute ago   Up About a minute             127.0.0.1:8083->8083/tcp
+subsanacion-ensamble-ordenes-service-1      subsanacion/ordenes-service:1.0      "java -XX:MaxRAMPerc…"   ordenes-service      About a minute ago   Up About a minute             127.0.0.1:8081->8081/tcp
+subsanacion-ensamble-portal-service-1       subsanacion/portal-service:1.0       "java -XX:MaxRAMPerc…"   portal-service       About a minute ago   Up About a minute             127.0.0.1:8080->8080/tcp
+subsanacion-ensamble-robots-service-1       subsanacion/robots-service:1.0       "java -XX:MaxRAMPerc…"   robots-service       About a minute ago   Up 59 seconds                 127.0.0.1:8082->8082/tcp

@@ -1,0 +1,47 @@
+{
+  "prueba": "inspecciones_persistidas_200",
+  "fecha_utc": "2026-12-16T15:54:07.522907+00:00",
+  "metodo": "GET",
+  "url": "http://127.0.0.1:8084/api/inspecciones",
+  "entrada": null,
+  "estado_esperado": 200,
+  "estado_obtenido": 200,
+  "correcto": true,
+  "respuesta": [
+    {
+      "id": 5,
+      "ordenId": 3,
+      "resultado": "APROBADO",
+      "observacion": "Corrección revisada; uniones conformes",
+      "fecha": "2026-12-16 15:54:07.326253"
+    },
+    {
+      "id": 4,
+      "ordenId": 3,
+      "resultado": "RECHAZADO",
+      "observacion": "Ajustar unión del panel lateral",
+      "fecha": "2026-12-16 15:54:07.252046"
+    },
+    {
+      "id": 3,
+      "ordenId": 2,
+      "resultado": "APROBADO",
+      "observacion": "Corrección revisada; uniones conformes",
+      "fecha": "2026-12-16 15:13:18.048175"
+    },
+    {
+      "id": 2,
+      "ordenId": 2,
+      "resultado": "RECHAZADO",
+      "observacion": "Ajustar unión del panel lateral",
+      "fecha": "2026-12-16 15:13:13.935164"
+    },
+    {
+      "id": 1,
+      "ordenId": 1,
+      "resultado": "APROBADO",
+      "observacion": "Uniones de carrocería revisadas; ensamblaje conforme en la simulación.",
+      "fecha": "2026-12-16 15:10:38.91893"
+    }
+  ]
+}

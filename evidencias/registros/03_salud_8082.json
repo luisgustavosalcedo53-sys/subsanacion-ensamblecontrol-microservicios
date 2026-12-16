@@ -1,0 +1,13 @@
+{
+  "prueba": "salud_8082",
+  "fecha_utc": "2026-12-16T15:54:05.794264+00:00",
+  "metodo": "GET",
+  "url": "http://127.0.0.1:8082/actuator/health",
+  "entrada": null,
+  "estado_esperado": 200,
+  "estado_obtenido": 200,
+  "correcto": true,
+  "respuesta": {
+    "status": "UP"
+  }
+}

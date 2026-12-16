@@ -1,0 +1,20 @@
+flowchart TD
+ U[Operador] --> P[portal-service:8080 MVC]
+ P --> O[ordenes-service:8081]
+ P --> R[robots-service:8082]
+ P --> I[inventario-service:8083]
+ P --> C[calidad-service:8084]
+ O --> R
+ O --> I
+ O --> C
+ C --> O
+ O --> OD[(ordenesdb)]
+ R --> RD[(robotsdb)]
+ I --> ID[(inventariodb)]
+ C --> CD[(calidaddb)]
+ subgraph PostgreSQL bd-service
+ OD
+ RD
+ ID
+ CD
+ end

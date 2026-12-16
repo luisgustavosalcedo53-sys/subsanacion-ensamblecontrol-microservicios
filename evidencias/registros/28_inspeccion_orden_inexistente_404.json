@@ -1,0 +1,17 @@
+{
+  "prueba": "inspeccion_orden_inexistente_404",
+  "fecha_utc": "2026-12-16T15:54:07.436362+00:00",
+  "metodo": "POST",
+  "url": "http://127.0.0.1:8084/api/inspecciones",
+  "entrada": {
+    "ordenId": 99999,
+    "resultado": "APROBADO",
+    "observacion": "Prueba de ID inválido"
+  },
+  "estado_esperado": 404,
+  "estado_obtenido": 404,
+  "correcto": true,
+  "respuesta": {
+    "error": "La orden no existe"
+  }
+}

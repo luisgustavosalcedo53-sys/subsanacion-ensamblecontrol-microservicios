@@ -1,0 +1,21 @@
+{
+  "prueba": "inspeccion_rechazada_201",
+  "fecha_utc": "2026-12-16T15:54:07.268420+00:00",
+  "metodo": "POST",
+  "url": "http://127.0.0.1:8084/api/inspecciones",
+  "entrada": {
+    "ordenId": 3,
+    "resultado": "RECHAZADO",
+    "observacion": "Ajustar unión del panel lateral"
+  },
+  "estado_esperado": 201,
+  "estado_obtenido": 201,
+  "correcto": true,
+  "respuesta": {
+    "id": 4,
+    "ordenId": 3,
+    "resultado": "RECHAZADO",
+    "observacion": "Ajustar unión del panel lateral",
+    "fecha": "2026-12-16 15:54:07.252046"
+  }
+}

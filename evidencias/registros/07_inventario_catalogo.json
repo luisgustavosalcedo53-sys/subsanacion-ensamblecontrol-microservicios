@@ -1,0 +1,30 @@
+{
+  "prueba": "inventario_catalogo",
+  "fecha_utc": "2026-12-16T15:54:05.943710+00:00",
+  "metodo": "GET",
+  "url": "http://127.0.0.1:8083/api/piezas",
+  "entrada": null,
+  "estado_esperado": 200,
+  "estado_obtenido": 200,
+  "correcto": true,
+  "respuesta": [
+    {
+      "id": 1,
+      "nombre": "Kit de carrocería",
+      "stock": 40,
+      "unidad": "kits"
+    },
+    {
+      "id": 2,
+      "nombre": "Panel lateral",
+      "stock": 120,
+      "unidad": "unidades"
+    },
+    {
+      "id": 3,
+      "nombre": "Conjunto de puertas",
+      "stock": 30,
+      "unidad": "juegos"
+    }
+  ]
+}

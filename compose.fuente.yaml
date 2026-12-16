@@ -1,0 +1,16 @@
+services:
+  portal-service:
+    build:
+      dockerfile: portal-service/Dockerfile
+  ordenes-service:
+    build:
+      dockerfile: ordenes-service/Dockerfile
+  robots-service:
+    build:
+      dockerfile: robots-service/Dockerfile
+  inventario-service:
+    build:
+      dockerfile: inventario-service/Dockerfile
+  calidad-service:
+    build:
+      dockerfile: calidad-service/Dockerfile

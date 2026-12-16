@@ -1,0 +1,9 @@
+$ docker compose exec -T bd-service psql -U administrador -d ordenesdb -c SELECT * FROM ordenes ORDER BY id;
+
+ id |        modelo         | cantidad | robot_id | pieza_id |   estado   |           fecha            
+----+-----------------------+----------+----------+----------+------------+----------------------------
+  1 | Sedán EC-2026         |        3 |        1 |        1 | COMPLETADA | 2026-12-16 15:10:15.479911
+  2 | Coupé de verificación |        2 |        2 |        2 | COMPLETADA | 2026-12-16 15:13:01.506217
+  3 | Coupé de verificación |        2 |        2 |        2 | COMPLETADA | 2026-12-16 15:54:06.860966
+(3 rows)
+

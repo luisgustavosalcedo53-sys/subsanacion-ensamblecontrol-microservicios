@@ -1,0 +1,16 @@
+target/
+**/target/
+data/
+**/data/
+.github/modernize/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.log
+*.mv.db
+*.trace.db
+*.lock.db
+.env
+.env.*
+!.env.example

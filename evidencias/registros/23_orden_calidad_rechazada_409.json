@@ -1,0 +1,13 @@
+{
+  "prueba": "orden_calidad_rechazada_409",
+  "fecha_utc": "2026-12-16T15:54:07.308241+00:00",
+  "metodo": "POST",
+  "url": "http://127.0.0.1:8081/api/ordenes/3/finalizar",
+  "entrada": null,
+  "estado_esperado": 409,
+  "estado_obtenido": 409,
+  "correcto": true,
+  "respuesta": {
+    "error": "La última inspección debe estar aprobada"
+  }
+}

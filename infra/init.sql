@@ -1,0 +1,16 @@
+CREATE USER ordenes WITH PASSWORD 'ordenes_local_2026';
+CREATE DATABASE ordenesdb OWNER ordenes;
+REVOKE CONNECT ON DATABASE ordenesdb FROM PUBLIC;
+GRANT CONNECT ON DATABASE ordenesdb TO ordenes;
+CREATE USER robots WITH PASSWORD 'robots_local_2026';
+CREATE DATABASE robotsdb OWNER robots;
+REVOKE CONNECT ON DATABASE robotsdb FROM PUBLIC;
+GRANT CONNECT ON DATABASE robotsdb TO robots;
+CREATE USER inventario WITH PASSWORD 'inventario_local_2026';
+CREATE DATABASE inventariodb OWNER inventario;
+REVOKE CONNECT ON DATABASE inventariodb FROM PUBLIC;
+GRANT CONNECT ON DATABASE inventariodb TO inventario;
+CREATE USER calidad WITH PASSWORD 'calidad_local_2026';
+CREATE DATABASE calidaddb OWNER calidad;
+REVOKE CONNECT ON DATABASE calidaddb FROM PUBLIC;
+GRANT CONNECT ON DATABASE calidaddb TO calidad;

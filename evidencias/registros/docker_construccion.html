@@ -1,0 +1,225 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Docker construccion</title><style>*{box-sizing:border-box}body{margin:0;background:#eef2f7;color:#18263d;font:16px "Segoe UI",Arial,sans-serif}header{background:#14263f;color:white;padding:22px 5%;display:flex;justify-content:space-between;align-items:center}header strong{font-size:25px}header small{display:block;color:#a9c6e5;margin-top:5px}nav{display:flex;gap:8px;flex-wrap:wrap}nav a{color:white;text-decoration:none;padding:10px 14px;border:1px solid #50617a;border-radius:7px}main{max-width:1280px;margin:32px auto;padding:0 28px}h1{font-size:31px;margin-bottom:8px}h2{font-size:21px}p{line-height:1.6}.muted{color:#5d6b7d}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin:24px 0}.card,section{background:white;border:1px solid #dce3ee;border-radius:12px;padding:22px;margin-bottom:22px}.card b{font-size:30px;display:block;margin-top:10px}.pill{display:inline-block;background:#e3efff;color:#1754a3;padding:5px 10px;border-radius:16px;font-size:13px;font-weight:600}table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;background:#e9eff8;color:#334a66}td,th{padding:13px 10px;border-bottom:1px solid #e3e8f0}tr:last-child td{border-bottom:0}.table-wrap{overflow:auto}a{color:#1759a5}button,.button{background:#1765c1;color:white;padding:11px 18px;border:0;border-radius:7px;cursor:pointer;text-decoration:none;font:inherit;display:inline-block}button.secondary{background:#455b73}form.inline{display:inline}form.inline button{padding:6px 9px;font-size:13px}label{display:block;font-weight:600;margin:14px 0 6px}input,select,textarea{width:100%;padding:11px;border:1px solid #a9b7c8;border-radius:6px;font:inherit}textarea{min-height:70px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.error{color:#ae283b;background:#fff0f2;padding:12px;border-radius:6px;margin:8px 0}.ok{background:#dcf5e8;color:#20603f;padding:12px;border-radius:6px}footer{padding:20px 5%;font-size:13px;color:#53647b}.hero{display:flex;align-items:center;gap:25px}.hero svg{width:230px;flex-shrink:0}.note{border-left:4px solid #d99b22;padding:12px 18px;background:#fff6e3}.state{font-size:12px;font-weight:700;color:#24558e}.formbox{max-width:760px}.flow{display:flex;gap:8px;flex-wrap:wrap}.flow span{padding:14px;background:#e7f0ff;border-radius:8px}@media(max-width:760px){.grid{grid-template-columns:1fr}header{display:block}nav{margin-top:18px}.hero{display:block}main{padding:0 15px}}
+ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#15263f;color:#e3edf8;padding:18px;border-radius:9px;font:14px Consolas,monospace} .record{break-inside:avoid} code{font-family:Consolas,monospace}</style><header><strong>Evidencias de ejecución</strong><span>Examen de subsanación</span></header><main><h1>Docker construccion</h1><p class="muted">Registro real guardado durante la verificación local.</p><pre> Image subsanacion/robots-service:1.0 Building 
+ Image subsanacion/inventario-service:1.0 Building 
+ Image subsanacion/calidad-service:1.0 Building 
+ Image subsanacion/portal-service:1.0 Building 
+ Image subsanacion/ordenes-service:1.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 3.28kB 0.1s done
+#1 DONE 0.1s
+
+#2 [robots-service internal] load build definition from Dockerfile.local
+#2 transferring dockerfile: 341B done
+#2 DONE 0.4s
+
+#3 [ordenes-service internal] load build definition from Dockerfile.local
+#3 transferring dockerfile: 343B 0.0s done
+#3 DONE 0.4s
+
+#4 [calidad-service internal] load build definition from Dockerfile.local
+#4 transferring dockerfile: 343B done
+#4 DONE 0.4s
+
+#5 [calidad-service internal] load metadata for docker.io/library/eclipse-temurin:17-jre
+#5 ...
+
+#6 [inventario-service internal] load build definition from Dockerfile.local
+#6 transferring dockerfile: 349B done
+#6 DONE 0.4s
+
+#7 [portal-service internal] load build definition from Dockerfile.local
+#7 transferring dockerfile: 341B done
+#7 DONE 0.5s
+
+#5 [inventario-service internal] load metadata for docker.io/library/eclipse-temurin:17-jre
+#5 DONE 0.2s
+
+#8 [robots-service internal] load .dockerignore
+#8 transferring context: 89B done
+#8 DONE 0.1s
+
+#9 [inventario-service internal] load build context
+#9 DONE 0.0s
+
+#10 [inventario-service 1/4] FROM docker.io/library/eclipse-temurin:17-jre@sha256:7b3f930567d8ba7b2abb76dda6a57a4ee8d626e561358e59913dd10a86284acf
+#10 resolve docker.io/library/eclipse-temurin:17-jre@sha256:7b3f930567d8ba7b2abb76dda6a57a4ee8d626e561358e59913dd10a86284acf
+#10 resolve docker.io/library/eclipse-temurin:17-jre@sha256:7b3f930567d8ba7b2abb76dda6a57a4ee8d626e561358e59913dd10a86284acf 0.3s done
+#10 DONE 0.4s
+
+#11 [ordenes-service internal] load build context
+#11 transferring context: 15.40MB 4.7s
+#11 ...
+
+#12 [portal-service internal] load build context
+#12 transferring context: 26.91MB 8.3s done
+#12 DONE 8.7s
+
+#13 [portal-service 2/4] WORKDIR /app
+#13 CACHED
+
+#14 [robots-service 3/4] RUN useradd --system --uid 10001 appuser &amp;&amp; mkdir -p /app/data &amp;&amp; chown -R appuser /app
+#14 CACHED
+
+#11 [ordenes-service internal] load build context
+#11 ...
+
+#15 [portal-service 4/4] COPY portal-service/target/portal-service-1.0.0.jar /app/app.jar
+#15 DONE 0.3s
+
+#16 [portal-service] exporting to image
+#16 exporting layers
+#16 ...
+
+#11 [ordenes-service internal] load build context
+#11 transferring context: 30.08MB 9.0s done
+#11 DONE 9.3s
+
+#9 [inventario-service internal] load build context
+#9 transferring context: 30.07MB 9.1s done
+#9 DONE 9.4s
+
+#17 [inventario-service 4/4] COPY inventario-service/target/inventario-service-1.0.0.jar /app/app.jar
+#17 ...
+
+#18 [ordenes-service 4/4] COPY ordenes-service/target/ordenes-service-1.0.0.jar /app/app.jar
+#18 DONE 0.2s
+
+#19 [robots-service internal] load build context
+#19 transferring context: 30.07MB 9.0s done
+#19 DONE 9.5s
+
+#20 [calidad-service internal] load build context
+#20 transferring context: 30.07MB 9.1s done
+#20 DONE 9.5s
+
+#17 [inventario-service 4/4] COPY inventario-service/target/inventario-service-1.0.0.jar /app/app.jar
+#17 DONE 0.2s
+
+#21 [ordenes-service] exporting to image
+#21 ...
+
+#22 [robots-service 4/4] COPY robots-service/target/robots-service-1.0.0.jar /app/app.jar
+#22 DONE 0.2s
+
+#23 [calidad-service 4/4] COPY calidad-service/target/calidad-service-1.0.0.jar /app/app.jar
+#23 DONE 0.2s
+
+#24 [calidad-service] exporting to image
+#24 ...
+
+#16 [portal-service] exporting to image
+#16 exporting layers 1.9s done
+#16 exporting manifest sha256:5d44a510ed12e6a2514ce9e450bd1a2a1414c8bc91fbfbe4f86b992043d3eb23 0.0s done
+#16 exporting config sha256:f40da9cab32468844becade0ad8c7b9aca127bbac8a1821f4075f9bf9fa60571 0.0s done
+#16 exporting attestation manifest sha256:6887f7f1d8634cb2133125b91163e171606192dd2d2bc70ab37299c73ccaf622 0.0s done
+#16 exporting manifest list sha256:8d5478dcecf723214e4d400c3ae52875dbd3c4b8e3851d72887429402d7a1017 0.0s done
+#16 naming to docker.io/subsanacion/portal-service:1.0 done
+#16 unpacking to docker.io/subsanacion/portal-service:1.0 0.3s done
+#16 DONE 2.4s
+
+#21 [ordenes-service] exporting to image
+#21 exporting layers 2.1s done
+#21 exporting manifest sha256:ef0e32bbceb8b0c54b195f4bd2d4487a8dec3ea041b4f4f12e5fc6fbfcfb1d6b 0.1s done
+#21 exporting config sha256:69f2b17dd56d61c79e74445587f0c2a245e8a267a7225024f5e78d63913ae0f8 0.1s done
+#21 exporting attestation manifest sha256:77ce9e0ce676c52a48fbf896b5106201edb7140f109d93b86d445966016c2884
+#21 exporting attestation manifest sha256:77ce9e0ce676c52a48fbf896b5106201edb7140f109d93b86d445966016c2884 0.1s done
+#21 exporting manifest list sha256:baad3bb68eb23ec86b40c65d42df4522c8b6704cd2c74eafb6242f5439b88745 0.1s done
+#21 naming to docker.io/subsanacion/ordenes-service:1.0
+#21 naming to docker.io/subsanacion/ordenes-service:1.0 0.0s done
+#21 unpacking to docker.io/subsanacion/ordenes-service:1.0
+#21 ...
+
+#25 [portal-service] resolving provenance for metadata file
+#25 DONE 0.0s
+
+#24 [calidad-service] exporting to image
+#24 exporting layers 2.2s done
+#24 exporting manifest sha256:a2a6f1ce11248a64a2e4bc284d6e83a8b5f49b3f6d92043c86f25e023be7c552 0.1s done
+#24 exporting config sha256:71e632cd79f6918683e46cf61652c74e81a2811967adbec25af5b7faf5caedc8 0.1s done
+#24 exporting attestation manifest sha256:dab47169701a240ac74c523d7de880f02b222895678b2f1fcb6df7d037f1621b 0.1s done
+#24 exporting manifest list sha256:96ad08f9abd60e560ad5d818699a3539e6e2441c4c8cf786a85b06106f95c6f2 0.1s done
+#24 naming to docker.io/subsanacion/calidad-service:1.0
+#24 ...
+
+#21 [ordenes-service] exporting to image
+#21 unpacking to docker.io/subsanacion/ordenes-service:1.0 0.5s done
+#21 DONE 3.1s
+
+#24 [calidad-service] exporting to image
+#24 naming to docker.io/subsanacion/calidad-service:1.0 0.0s done
+#24 unpacking to docker.io/subsanacion/calidad-service:1.0
+#24 unpacking to docker.io/subsanacion/calidad-service:1.0 0.4s done
+#24 DONE 3.2s
+
+#26 [ordenes-service] resolving provenance for metadata file
+#26 DONE 0.0s
+
+#27 [inventario-service] exporting to image
+#27 exporting layers 2.2s done
+#27 exporting manifest sha256:c5ad08915d6ce3a979e926775907bc6e71d14d1e6a1c4b58a20e91da4b7856e4 0.1s done
+#27 exporting config sha256:3c54633d82584dda427ad34e2a33cd8133a87c192fb38462b7aa55d618017608 0.1s done
+#27 exporting attestation manifest sha256:ce82cfbfab1cffd531ca5690b287977f705c1a628d9b5e9a9d9b7e92e19448bd 0.1s done
+#27 exporting manifest list sha256:98cdcb24a168caad8be438da46d368894a3f00b85774354394f26aa1fd01fc02 0.1s done
+#27 naming to docker.io/subsanacion/inventario-service:1.0 0.0s done
+#27 unpacking to docker.io/subsanacion/inventario-service:1.0 0.5s done
+#27 DONE 3.2s
+
+#28 [robots-service] exporting to image
+#28 exporting layers 2.2s done
+#28 exporting manifest sha256:d4c46f82749e13899cd9b0bf8292dd677b82d7912ed120b0a95621db9f792a5e 0.1s done
+#28 exporting config sha256:81f32b71ea6d9e24f838cb6504a7e0caf624d5f8f93bb1fbdd29fed789590b01 0.1s done
+#28 exporting attestation manifest sha256:fbaa635f651ef9a2ebbaf7e4a44fcf038d3ce63cb58ac73e9ae5d4ffcdf809fc 0.1s done
+#28 exporting manifest list sha256:1b5bb522f0e3596486b528def3d6ed0df92d5666267a9b5bf08d87c31fb02ee4 0.1s done
+#28 naming to docker.io/subsanacion/robots-service:1.0 0.0s done
+#28 unpacking to docker.io/subsanacion/robots-service:1.0 0.5s done
+#28 DONE 3.2s
+
+#29 [inventario-service] resolving provenance for metadata file
+#29 DONE 0.1s
+
+#30 [robots-service] resolving provenance for metadata file
+#30 DONE 0.0s
+
+#31 [calidad-service] resolving provenance for metadata file
+#31 DONE 0.1s
+ Image subsanacion/calidad-service:1.0 Built 
+ Image subsanacion/inventario-service:1.0 Built 
+ Image subsanacion/ordenes-service:1.0 Built 
+ Image subsanacion/portal-service:1.0 Built 
+ Image subsanacion/robots-service:1.0 Built 
+time=&quot;2026-12-16T10:52:56-05:00&quot; level=warning msg=&quot;Found orphan containers (subsanacion-ensamble-grua-mvc-1) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up.&quot;
+ Container subsanacion-ensamble-bd-service-1 Recreate 
+ Container subsanacion-ensamble-bd-service-1 Recreated 
+ Container subsanacion-ensamble-calidad-service-1 Recreate 
+ Container subsanacion-ensamble-robots-service-1 Recreate 
+ Container subsanacion-ensamble-portal-service-1 Recreate 
+ Container subsanacion-ensamble-ordenes-service-1 Recreate 
+ Container subsanacion-ensamble-inventario-service-1 Recreate 
+ Container subsanacion-ensamble-calidad-service-1 Recreated 
+ Container subsanacion-ensamble-robots-service-1 Recreated 
+ Container subsanacion-ensamble-portal-service-1 Recreated 
+ Container subsanacion-ensamble-ordenes-service-1 Recreated 
+ Container subsanacion-ensamble-inventario-service-1 Recreated 
+ Container subsanacion-ensamble-bd-service-1 Starting 
+ Container subsanacion-ensamble-bd-service-1 Started 
+ Container subsanacion-ensamble-bd-service-1 Waiting 
+ Container subsanacion-ensamble-bd-service-1 Waiting 
+ Container subsanacion-ensamble-bd-service-1 Waiting 
+ Container subsanacion-ensamble-bd-service-1 Waiting 
+ Container subsanacion-ensamble-bd-service-1 Waiting 
+ Container subsanacion-ensamble-bd-service-1 Healthy 
+ Container subsanacion-ensamble-inventario-service-1 Starting 
+ Container subsanacion-ensamble-bd-service-1 Healthy 
+ Container subsanacion-ensamble-portal-service-1 Starting 
+ Container subsanacion-ensamble-bd-service-1 Healthy 
+ Container subsanacion-ensamble-ordenes-service-1 Starting 
+ Container subsanacion-ensamble-bd-service-1 Healthy 
+ Container subsanacion-ensamble-calidad-service-1 Starting 
+ Container subsanacion-ensamble-bd-service-1 Healthy 
+ Container subsanacion-ensamble-robots-service-1 Starting 
+ Container subsanacion-ensamble-inventario-service-1 Started 
+ Container subsanacion-ensamble-portal-service-1 Started 
+ Container subsanacion-ensamble-ordenes-service-1 Started 
+ Container subsanacion-ensamble-calidad-service-1 Started 
+ Container subsanacion-ensamble-robots-service-1 Started 
+</pre></main></html>

@@ -1,0 +1,30 @@
+{
+  "prueba": "robots_catalogo",
+  "fecha_utc": "2026-12-16T15:54:05.889070+00:00",
+  "metodo": "GET",
+  "url": "http://127.0.0.1:8082/api/robots",
+  "entrada": null,
+  "estado_esperado": 200,
+  "estado_obtenido": 200,
+  "correcto": true,
+  "respuesta": [
+    {
+      "id": 1,
+      "nombre": "Brazo R-01",
+      "tarea": "Soldadura de carrocería",
+      "estado": "DISPONIBLE"
+    },
+    {
+      "id": 2,
+      "nombre": "Brazo R-02",
+      "tarea": "Montaje de paneles",
+      "estado": "DISPONIBLE"
+    },
+    {
+      "id": 3,
+      "nombre": "Brazo R-03",
+      "tarea": "Inspección de uniones",
+      "estado": "MANTENIMIENTO"
+    }
+  ]
+}

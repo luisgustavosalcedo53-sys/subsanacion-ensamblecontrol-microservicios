@@ -1,0 +1,70 @@
+ENSAMBLECONTROL — REGISTROS REALES DE VALIDACIÓN
+
+COMANDO: mvn -B package
+
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.118 s -- in pe.edu.portal.PlantaServiceHttpTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.144 s -- in pe.edu.ordenes.OrdenServiceTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.05 s -- in pe.edu.robots.ApiTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.70 s -- in pe.edu.inventario.ApiTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] subsanacion-java ................................... SUCCESS [  0.008 s]
+[INFO] portal-service ..................................... SUCCESS [ 24.131 s]
+[INFO] ordenes-service .................................... SUCCESS [ 11.943 s]
+[INFO] robots-service ..................................... SUCCESS [ 22.203 s]
+[INFO] inventario-service ................................. SUCCESS [ 17.114 s]
+[INFO] calidad-service .................................... SUCCESS [  2.399 s]
+[INFO] BUILD SUCCESS
+[INFO] Total time:  01:19 min
+[INFO] Finished at: 2026-12-16T10:51:29-05:00
+
+COMPROBACIONES HTTP CONTRA DOCKER
+salud_8080: esperado 200, obtenido 200 — correcto
+salud_8081: esperado 200, obtenido 200 — correcto
+salud_8082: esperado 200, obtenido 200 — correcto
+salud_8083: esperado 200, obtenido 200 — correcto
+salud_8084: esperado 200, obtenido 200 — correcto
+robots_catalogo: esperado 200, obtenido 200 — correcto
+inventario_catalogo: esperado 200, obtenido 200 — correcto
+robot_inexistente_404: esperado 404, obtenido 404 — correcto
+robot_id_invalido_400: esperado 400, obtenido 400 — correcto
+stock_negativo_400: esperado 400, obtenido 400 — correcto
+robot_estado_invalido_400: esperado 400, obtenido 400 — correcto
+orden_datos_invalidos_400: esperado 400, obtenido 400 — correcto
+orden_robot_inexistente_404: esperado 404, obtenido 404 — correcto
+orden_robot_mantenimiento_409: esperado 409, obtenido 409 — correcto
+orden_stock_insuficiente_409: esperado 409, obtenido 409 — correcto
+orden_creada_201: esperado 201, obtenido 201 — correcto
+orden_finalizar_pendiente_409: esperado 409, obtenido 409 — correcto
+inspeccion_orden_pendiente_409: esperado 409, obtenido 409 — correcto
+orden_iniciada_200: esperado 200, obtenido 200 — correcto
+orden_doble_inicio_409: esperado 409, obtenido 409 — correcto
+orden_sin_aprobacion_409: esperado 409, obtenido 409 — correcto
+inspeccion_rechazada_201: esperado 201, obtenido 201 — correcto
+orden_calidad_rechazada_409: esperado 409, obtenido 409 — correcto
+inspeccion_aprobada_201: esperado 201, obtenido 201 — correcto
+historial_inspecciones_200: esperado 200, obtenido 200 — correcto
+orden_completada_200: esperado 200, obtenido 200 — correcto
+orden_doble_finalizacion_409: esperado 409, obtenido 409 — correcto
+inspeccion_orden_inexistente_404: esperado 404, obtenido 404 — correcto
+inventario_ajuste_200: esperado 200, obtenido 200 — correcto
+inventario_restaurado_200: esperado 200, obtenido 200 — correcto
+robot_mantenimiento_200: esperado 200, obtenido 200 — correcto
+robot_restaurado_200: esperado 200, obtenido 200 — correcto
+ordenes_persistidas_200: esperado 200, obtenido 200 — correcto
+inspecciones_persistidas_200: esperado 200, obtenido 200 — correcto
+portal_robot_mantenimiento_200: esperado 200, obtenido 200 — correcto
+portal_robot_cambio_confirmado: esperado 200, obtenido 200 — correcto
+portal_robot_restaurado_200: esperado 200, obtenido 200 — correcto
+portal_stock_ajustado_200: esperado 200, obtenido 200 — correcto
+portal_stock_cambio_confirmado: esperado 200, obtenido 200 — correcto
+portal_stock_restaurado_200: esperado 200, obtenido 200 — correcto
+
+CAÍDA CONTROLADA
+Portal: HTTP 503 con inventario detenido.
+Órdenes: HTTP 503 con inventario detenido.
+Recuperación: inventario UP y portal HTTP 200.
+
+Los registros completos están en esta carpeta.

@@ -1,0 +1,105 @@
+name: subsanacion-ensamble
+services:
+  bd-service:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: administrador
+      POSTGRES_PASSWORD: admin_local_2026
+      POSTGRES_DB: administracion
+    volumes:
+      - planta-datos:/var/lib/postgresql/data
+      - ./infra/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U administrador -d administracion"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    networks: [planta]
+  portal-service:
+    build:
+      context: .
+      dockerfile: portal-service/Dockerfile
+    image: subsanacion/portal-service:1.0
+    ports: ["127.0.0.1:8080:8080"]
+    environment:
+      JAVA_TOOL_OPTIONS: "-Xms32m -Xmx192m"
+      ORDENES_URL: http://ordenes-service:8081
+      ROBOTS_URL: http://robots-service:8082
+      INVENTARIO_URL: http://inventario-service:8083
+      CALIDAD_URL: http://calidad-service:8084
+    depends_on:
+      bd-service:
+        condition: service_healthy
+    networks: [planta]
+  ordenes-service:
+    build:
+      context: .
+      dockerfile: ordenes-service/Dockerfile
+    image: subsanacion/ordenes-service:1.0
+    ports: ["127.0.0.1:8081:8081"]
+    environment:
+      JAVA_TOOL_OPTIONS: "-Xms32m -Xmx192m"
+      DB_URL: jdbc:postgresql://bd-service:5432/ordenesdb
+      DB_USER: ordenes
+      DB_PASSWORD: ordenes_local_2026
+      ORDENES_URL: http://ordenes-service:8081
+      ROBOTS_URL: http://robots-service:8082
+      INVENTARIO_URL: http://inventario-service:8083
+      CALIDAD_URL: http://calidad-service:8084
+    depends_on:
+      bd-service:
+        condition: service_healthy
+    networks: [planta]
+  robots-service:
+    build:
+      context: .
+      dockerfile: robots-service/Dockerfile
+    image: subsanacion/robots-service:1.0
+    ports: ["127.0.0.1:8082:8082"]
+    environment:
+      JAVA_TOOL_OPTIONS: "-Xms32m -Xmx192m"
+      DB_URL: jdbc:postgresql://bd-service:5432/robotsdb
+      DB_USER: robots
+      DB_PASSWORD: robots_local_2026
+    depends_on:
+      bd-service:
+        condition: service_healthy
+    networks: [planta]
+  inventario-service:
+    build:
+      context: .
+      dockerfile: inventario-service/Dockerfile
+    image: subsanacion/inventario-service:1.0
+    ports: ["127.0.0.1:8083:8083"]
+    environment:
+      JAVA_TOOL_OPTIONS: "-Xms32m -Xmx192m"
+      DB_URL: jdbc:postgresql://bd-service:5432/inventariodb
+      DB_USER: inventario
+      DB_PASSWORD: inventario_local_2026
+    depends_on:
+      bd-service:
+        condition: service_healthy
+    networks: [planta]
+  calidad-service:
+    build:
+      context: .
+      dockerfile: calidad-service/Dockerfile
+    image: subsanacion/calidad-service:1.0
+    ports: ["127.0.0.1:8084:8084"]
+    environment:
+      JAVA_TOOL_OPTIONS: "-Xms32m -Xmx192m"
+      DB_URL: jdbc:postgresql://bd-service:5432/calidaddb
+      DB_USER: calidad
+      DB_PASSWORD: calidad_local_2026
+      ORDENES_URL: http://ordenes-service:8081
+      ROBOTS_URL: http://robots-service:8082
+      INVENTARIO_URL: http://inventario-service:8083
+      CALIDAD_URL: http://calidad-service:8084
+    depends_on:
+      bd-service:
+        condition: service_healthy
+    networks: [planta]
+networks:
+  planta:
+volumes:
+  planta-datos:

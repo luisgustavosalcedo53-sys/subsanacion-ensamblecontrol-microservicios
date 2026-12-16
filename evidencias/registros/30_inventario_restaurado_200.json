@@ -1,0 +1,18 @@
+{
+  "prueba": "inventario_restaurado_200",
+  "fecha_utc": "2026-12-16T15:54:07.463868+00:00",
+  "metodo": "PATCH",
+  "url": "http://127.0.0.1:8083/api/piezas/2/stock",
+  "entrada": {
+    "stock": 120
+  },
+  "estado_esperado": 200,
+  "estado_obtenido": 200,
+  "correcto": true,
+  "respuesta": {
+    "id": 2,
+    "nombre": "Panel lateral",
+    "stock": 120,
+    "unidad": "unidades"
+  }
+}

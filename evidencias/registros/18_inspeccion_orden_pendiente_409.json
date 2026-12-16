@@ -1,0 +1,17 @@
+{
+  "prueba": "inspeccion_orden_pendiente_409",
+  "fecha_utc": "2026-12-16T15:54:07.134340+00:00",
+  "metodo": "POST",
+  "url": "http://127.0.0.1:8084/api/inspecciones",
+  "entrada": {
+    "ordenId": 3,
+    "resultado": "APROBADO",
+    "observacion": "No se debe permitir en pendiente"
+  },
+  "estado_esperado": 409,
+  "estado_obtenido": 409,
+  "correcto": true,
+  "respuesta": {
+    "error": "Solo se inspeccionan órdenes en proceso"
+  }
+}

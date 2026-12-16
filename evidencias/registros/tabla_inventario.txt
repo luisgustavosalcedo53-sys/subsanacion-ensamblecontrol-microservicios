@@ -1,0 +1,9 @@
+$ docker compose exec -T bd-service psql -U administrador -d inventariodb -c SELECT * FROM piezas ORDER BY id;
+
+ id |       nombre        | stock |  unidad  
+----+---------------------+-------+----------
+  1 | Kit de carrocería   |    40 | kits
+  2 | Panel lateral       |   120 | unidades
+  3 | Conjunto de puertas |    30 | juegos
+(3 rows)
+

@@ -1,0 +1,16 @@
+[
+  {
+    "metodo": "GET",
+    "url": "http://127.0.0.1:8080/inventario",
+    "esperado": 503,
+    "obtenido": 503,
+    "respuesta": "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Solicitud no completada — EnsambleControl</title><link rel=\"stylesheet\" href=\"/estilos.css\"></head><body><header><div><strong>EnsambleControl</strong><small>Simulación de una planta de ensamblaje</small></div><nav><a href=\"/\">Panel</a><a href=\"/ordenes\">Órdenes</a><a href=\"/robots\">Robots</a><a href=\"/inventario\">Inventario</a><a href=\"/calidad\">Calidad</a><a href=\"/arquitectura\">Arquitectura</a></nav></header><main><section><span class=\"pill\">HTTP 503</span><h1>No se pudo completar la solicitud</h1><p class=\"error\">Un servicio de la planta no está disponible. Inténtalo nuevamente.</p><p>Los servicios se comunican por HTTP. Si alguno está detenido, vuelve a intentarlo después de recuperarlo.</p><a class=\"button\" href=\"/\">Volver al panel</a> <a href=\"/ordenes\">Ver órdenes</a></section></main><footer>Examen de subsanación · Java / Spring Boot · Entorno académico local</footer></body></html>\r\n"
+  },
+  {
+    "metodo": "POST",
+    "url": "http://127.0.0.1:8081/api/ordenes",
+    "esperado": 503,
+    "obtenido": 503,
+    "respuesta": "{\"error\":\"Un servicio requerido no está disponible\"}"
+  }
+]

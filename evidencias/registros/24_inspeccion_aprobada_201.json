@@ -1,0 +1,21 @@
+{
+  "prueba": "inspeccion_aprobada_201",
+  "fecha_utc": "2026-12-16T15:54:07.335014+00:00",
+  "metodo": "POST",
+  "url": "http://127.0.0.1:8084/api/inspecciones",
+  "entrada": {
+    "ordenId": 3,
+    "resultado": "APROBADO",
+    "observacion": "Corrección revisada; uniones conformes"
+  },
+  "estado_esperado": 201,
+  "estado_obtenido": 201,
+  "correcto": true,
+  "respuesta": {
+    "id": 5,
+    "ordenId": 3,
+    "resultado": "APROBADO",
+    "observacion": "Corrección revisada; uniones conformes",
+    "fecha": "2026-12-16 15:54:07.326253"
+  }
+}

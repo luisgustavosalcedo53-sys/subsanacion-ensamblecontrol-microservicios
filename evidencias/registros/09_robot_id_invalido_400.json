@@ -1,0 +1,13 @@
+{
+  "prueba": "robot_id_invalido_400",
+  "fecha_utc": "2026-12-16T15:54:06.036889+00:00",
+  "metodo": "GET",
+  "url": "http://127.0.0.1:8082/api/robots/abc",
+  "entrada": null,
+  "estado_esperado": 400,
+  "estado_obtenido": 400,
+  "correcto": true,
+  "respuesta": {
+    "error": "Formato de solicitud inválido"
+  }
+}

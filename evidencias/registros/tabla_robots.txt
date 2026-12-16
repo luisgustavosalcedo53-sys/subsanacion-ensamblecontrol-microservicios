@@ -1,0 +1,9 @@
+$ docker compose exec -T bd-service psql -U administrador -d robotsdb -c SELECT * FROM robots ORDER BY id;
+
+ id |   nombre   |          tarea          |    estado     
+----+------------+-------------------------+---------------
+  1 | Brazo R-01 | Soldadura de carrocería | DISPONIBLE
+  2 | Brazo R-02 | Montaje de paneles      | DISPONIBLE
+  3 | Brazo R-03 | Inspección de uniones   | MANTENIMIENTO
+(3 rows)
+

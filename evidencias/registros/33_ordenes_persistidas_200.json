@@ -1,0 +1,39 @@
+{
+  "prueba": "ordenes_persistidas_200",
+  "fecha_utc": "2026-12-16T15:54:07.512703+00:00",
+  "metodo": "GET",
+  "url": "http://127.0.0.1:8081/api/ordenes",
+  "entrada": null,
+  "estado_esperado": 200,
+  "estado_obtenido": 200,
+  "correcto": true,
+  "respuesta": [
+    {
+      "id": 3,
+      "modelo": "Coupé de verificación",
+      "cantidad": 2,
+      "robotId": 2,
+      "piezaId": 2,
+      "estado": "COMPLETADA",
+      "fecha": "2026-12-16 15:54:06.860966"
+    },
+    {
+      "id": 2,
+      "modelo": "Coupé de verificación",
+      "cantidad": 2,
+      "robotId": 2,
+      "piezaId": 2,
+      "estado": "COMPLETADA",
+      "fecha": "2026-12-16 15:13:01.506217"
+    },
+    {
+      "id": 1,
+      "modelo": "Sedán EC-2026",
+      "cantidad": 3,
+      "robotId": 1,
+      "piezaId": 1,
+      "estado": "COMPLETADA",
+      "fecha": "2026-12-16 15:10:15.479911"
+    }
+  ]
+}

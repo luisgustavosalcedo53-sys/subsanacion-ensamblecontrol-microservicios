@@ -1,0 +1,24 @@
+{
+  "prueba": "orden_creada_201",
+  "fecha_utc": "2026-12-16T15:54:06.904031+00:00",
+  "metodo": "POST",
+  "url": "http://127.0.0.1:8081/api/ordenes",
+  "entrada": {
+    "modelo": "Coupé de verificación",
+    "cantidad": 2,
+    "robotId": 2,
+    "piezaId": 2
+  },
+  "estado_esperado": 201,
+  "estado_obtenido": 201,
+  "correcto": true,
+  "respuesta": {
+    "id": 3,
+    "modelo": "Coupé de verificación",
+    "cantidad": 2,
+    "robotId": 2,
+    "piezaId": 2,
+    "estado": "PENDIENTE",
+    "fecha": "2026-12-16 15:54:06.860966"
+  }
+}

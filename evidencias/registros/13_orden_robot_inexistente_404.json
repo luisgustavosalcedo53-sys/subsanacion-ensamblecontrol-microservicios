@@ -1,0 +1,18 @@
+{
+  "prueba": "orden_robot_inexistente_404",
+  "fecha_utc": "2026-12-16T15:54:06.743512+00:00",
+  "metodo": "POST",
+  "url": "http://127.0.0.1:8081/api/ordenes",
+  "entrada": {
+    "modelo": "Coupé de verificación",
+    "cantidad": 2,
+    "robotId": 99999,
+    "piezaId": 2
+  },
+  "estado_esperado": 404,
+  "estado_obtenido": 404,
+  "correcto": true,
+  "respuesta": {
+    "error": "El robot o la pieza no existe"
+  }
+}

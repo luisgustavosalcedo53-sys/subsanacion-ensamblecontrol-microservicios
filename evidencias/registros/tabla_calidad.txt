@@ -1,0 +1,11 @@
+$ docker compose exec -T bd-service psql -U administrador -d calidaddb -c SELECT * FROM inspecciones ORDER BY id;
+
+ id | orden_id | resultado |                              observacion                               |           fecha            
+----+----------+-----------+------------------------------------------------------------------------+----------------------------
+  1 |        1 | APROBADO  | Uniones de carrocería revisadas; ensamblaje conforme en la simulación. | 2026-12-16 15:10:38.91893
+  2 |        2 | RECHAZADO | Ajustar unión del panel lateral                                        | 2026-12-16 15:13:13.935164
+  3 |        2 | APROBADO  | Corrección revisada; uniones conformes                                 | 2026-12-16 15:13:18.048175
+  4 |        3 | RECHAZADO | Ajustar unión del panel lateral                                        | 2026-12-16 15:54:07.252046
+  5 |        3 | APROBADO  | Corrección revisada; uniones conformes                                 | 2026-12-16 15:54:07.326253
+(5 rows)
+

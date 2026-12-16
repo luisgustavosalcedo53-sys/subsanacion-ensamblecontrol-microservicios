@@ -1,0 +1,17 @@
+{
+  "prueba": "stock_negativo_400",
+  "fecha_utc": "2026-12-16T15:54:06.261026+00:00",
+  "metodo": "PATCH",
+  "url": "http://127.0.0.1:8083/api/piezas/1/stock",
+  "entrada": {
+    "stock": -1
+  },
+  "estado_esperado": 400,
+  "estado_obtenido": 400,
+  "correcto": true,
+  "respuesta": {
+    "error": [
+      "stock: must be greater than or equal to 0"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "prueba": "portal_stock_ajustado_200",
+  "fecha_utc": "2026-12-16T15:54:08.210041+00:00",
+  "metodo": "POST",
+  "url": "http://127.0.0.1:8080/inventario/2/stock",
+  "entrada": {
+    "stock": 125
+  },
+  "estado_esperado": 200,
+  "estado_obtenido": 200,
+  "correcto": true,
+  "respuesta": "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Inventario — EnsambleControl</title><link rel=\"stylesheet\" href=\"/estilos.css\"></head><body><header><div><strong>EnsambleControl</strong><small>Simulación de una planta de ensamblaje</small></div><nav><a href=\"/\">Panel</a><a href=\"/ordenes\">Órdenes</a><a href=\"/robots\">Robots</a><a href=\"/inventario\">Inventario</a><a href=\"/calidad\">Calidad</a><a href=\"/arquitectura\">Arquitectura</a></nav></header><main><h1>Inventario de materiales</h1><p class=\"muted\">Consulta y ajuste manual de existencias. Los valores no se descuentan al iniciar una orden.</p><section><table><thead><tr><th>ID</th><th>Pieza</th><th>Stock</th><th>Unidad</th><th>Ajustar existencias</th></tr></thead><tbody><tr><td>1</td><td>Kit de carrocería</td><td>40</td><td>kits</td><td><form method=\"post\" action=\"/inventario/1/stock\"><input type=\"number\" name=\"stock\" min=\"0\" max=\"1000000\" value=\"40\" required><button>Guardar stock</button></form></td></tr><tr><td>2</td><td>Panel lateral</td><td>125</td><td>unidades</td><td><form method=\"post\" action=\"/inventario/2/stock\"><input type=\"number\" name=\"stock\" min=\"0\" max=\"1000000\" value=\"125\" required><button>Guardar stock</button></form></td></tr><tr><td>3</td><td>Conjunto de puertas</td><td>30</td><td>juegos</td><td><form method=\"post\" action=\"/inventario/3/stock\"><input type=\"number\" name=\"stock\" min=\"0\" max=\"1000000\" value=\"30\" required><button>Guardar stock</button></form></td></tr></tbody></table></section></main><footer>Examen de subsanación · Java / Spring Boot · Entorno académico local</footer></body></html>\r\n"
+}
